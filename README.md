@@ -15,6 +15,10 @@ The overlay includes a closest-sound priority setting so crowded audio favors th
 2. Download or clone this project.
 3. Double-click `Run_TacticalCompass.bat`.
 
+OR
+
+Download the release and play rightaway
+
 The first launch creates a local `.venv` folder and installs the required packages. Later launches should be faster.
 
 ## Requirements
